@@ -4,6 +4,8 @@
 servers, writes the selected one into `scripts\NFSUServerChanger.ini` and starts the game. The
 `Host` line is the only thing it changes there.
 
+![NFSU Server Changer launcher](https://raw.githubusercontent.com/Pelorojo/NFSUServerChanger/master/docs/images/launcher.png)
+
 It is a lightweight, open source alternative to [kickStart](https://nfsa.ca/f7903). If you already use
 kickStart, there's no need for this launcher.
 
