@@ -12,8 +12,8 @@ It has two parts:
 
 ## Launcher or kickStart?
 Most players use **[kickStart](https://nfsa.ca/f7903)**, the community's full NFSU launcher: it records
-your hot laps and submits them, and has a GUI for all settings. If you have it, you
-don't need this launcher.
+your hot laps and submits them, and has a GUI for all settings. It installs the plugin with
+one click. If you have it, you don't need this launcher.
 
 The Server Changer launcher is a small, open source alternative for those who only want to pick a
 server and start the game - and above all the successor of the old LAN tool, see below.

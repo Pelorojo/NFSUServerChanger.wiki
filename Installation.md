@@ -2,6 +2,11 @@
 
 You need NFSU **v1.4**. Below, "game folder" is the folder with the game's `.exe`.
 
+## With kickStart
+If you use [kickStart](https://nfsa.ca/f7903), it installs and updates the plugin with one click -
+nothing to copy by hand, and you don't need the launcher. The rest of this page is for players
+without kickStart.
+
 ## The plugin
 1. Download `NFSU.Server.Changer.v<version>.zip` from the
    [Releases](https://github.com/Pelorojo/NFSUServerChanger/releases).
