@@ -7,7 +7,13 @@ If you use [kickStart](https://nfsa.ca/f7903), it installs and updates the plugi
 nothing to copy by hand, and you don't need the launcher. The rest of this page is for players
 without kickStart.
 
-## The plugin
+## With the launcher (easiest)
+Download the launcher from the [Releases](https://github.com/Pelorojo/NFSUServerChanger/releases/latest),
+put `NFSUServerChanger.exe` (Linux: `NFSUServerChanger`) into the game folder and start it. Click
+**Install plugin** in the red warning at the top - done. The launcher also keeps the plugin up to date.
+See [[Launcher]].
+
+## By hand
 1. Download `NFSU.Server.Changer.v<version>.zip` from the
    [Releases](https://github.com/Pelorojo/NFSUServerChanger/releases).
 2. Extract it into the game folder. You then have:
@@ -23,11 +29,6 @@ without kickStart.
    Host = nfs.onl
    ```
    Empty `Host` = the server built into the game's `.exe`.
-
-## With the launcher
-Put `NFSUServerChanger.exe` (Linux: `NFSUServerChanger`) into the game folder and start it. If the
-plugin is missing, a red warning at the top says so, with an **Install plugin** button. See
-[[Launcher]].
 
 ## Accounts
 Every server has its **own** accounts - an account on one server doesn't exist on another. The
