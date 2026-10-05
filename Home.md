@@ -32,9 +32,11 @@ The plugin and the launcher are a complete replacement for
 | EA Nation servers | Its status query waits for an answer these servers never send, so they never show as online and can't be used | Detected and listed |
 | Races without port forwarding | - | [[Hole Punching]] |
 | Linux | - | Native launcher, see [[Linux]] |
+| Your own servers | `servers.dat` | Same file, same format: taken over as they are |
 
 **Switching:** untick "Use server" in nfsuclient and close it, so it removes its `hosts` entry.
-Then install the plugin and the launcher ([[Installation]]).
+Then install the plugin and the launcher ([[Installation]]). Your own servers come along: if nfsuclient was in
+the game folder, the launcher shows them right away; otherwise copy its `servers.dat` into the game folder.
 
 ## Pages
 - [[Installation]]
